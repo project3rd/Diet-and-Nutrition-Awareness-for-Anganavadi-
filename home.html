@@ -1,0 +1,449 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Diet and Nutrition Awareness Tool for Anganwadi Students</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fffaf0;
+        }
+
+        header {
+            background: #4c956c;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        header h1 {
+            margin: 5px;
+        }
+
+        .kannada {
+            font-family: 'Noto Sans Kannada', 'Nirmala UI', sans-serif;
+            line-height: 2;
+        }
+
+        nav {
+            background: #386641;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 13px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            background: #6a994e;
+            border-radius: 5px;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 55px 20px;
+            background: #eaf7ed;
+        }
+
+        .welcome h1 {
+            color: #287a45;
+            font-size: 32px;
+        }
+
+        .welcome p {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .features {
+            max-width: 1100px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        .features h2 {
+            text-align: center;
+            color: #287a45;
+            margin-bottom: 30px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 22px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+            border-top: 5px solid #4c956c;
+        }
+
+        .feature-card h3 {
+            color: #287a45;
+        }
+
+        .feature-card p {
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .feature-card a {
+            display: inline-block;
+            background: #4c956c;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .feature-card a:hover {
+            background: #386641;
+        }
+
+        footer {
+            background: #386641;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 800px) {
+            .feature-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 550px) {
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .welcome h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>Diet and Nutrition Awareness Tool for Anganwadi Students</h1>
+
+        <h2 class="kannada">
+            ಅಂಗನವಾಡಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಆಹಾರ ಮತ್ತು ಪೌಷ್ಟಿಕಾಂಶ ಅರಿವು ಸಾಧನ
+        </h2>
+
+        <p>Healthy Food for Healthy Children</p>
+
+        <p class="kannada">
+            ಆರೋಗ್ಯಕರ ಮಕ್ಕಳಿಗಾಗಿ ಆರೋಗ್ಯಕರ ಆಹಾರ
+        </p>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="home.html">Home | ಮುಖಪುಟ</a>
+
+        <a href="foodgroups.html">Food Groups | ಆಹಾರ ಗುಂಪುಗಳು</a>
+
+        <a href="nutrition.html">Nutrition | ಪೌಷ್ಟಿಕಾಂಶ</a>
+
+        <a href="recipes.html">Recipes | ಅಡುಗೆ ವಿಧಾನಗಳು</a>
+
+        <a href="weeklymenu.html">Weekly Menu | ವಾರದ ಆಹಾರ ಪಟ್ಟಿ</a>
+
+        <a href="calculator.html">Quantity Calculator | ಪ್ರಮಾಣ ಲೆಕ್ಕಾಚಾರ</a>
+
+        <a href="healthytips.html">Healthy Food Tips | ಆರೋಗ್ಯಕರ ಆಹಾರ ಸಲಹೆಗಳು</a>
+
+        <a href="childgrowth.html">Child Growth | ಮಕ್ಕಳ ಬೆಳವಣಿಗೆ</a>
+
+        <a href="about.html">About Us | ನಮ್ಮ ಬಗ್ಗೆ</a>
+
+    </nav>
+
+
+    <!-- WELCOME SECTION -->
+
+    <section class="welcome">
+
+        <h1>Welcome to Nutrition Awareness</h1>
+
+        <h2 class="kannada">
+            ಪೌಷ್ಟಿಕಾಂಶ ಅರಿವು ಸಾಧನಕ್ಕೆ ಸ್ವಾಗತ
+        </h2>
+
+        <p>
+            Welcome to our Diet and Nutrition Awareness Tool.
+            This website provides information about healthy foods,
+            nutrition, recipes and balanced meals for children.
+        </p>
+
+        <p class="kannada">
+            ನಮ್ಮ ಆಹಾರ ಮತ್ತು ಪೌಷ್ಟಿಕಾಂಶ ಅರಿವು ಸಾಧನಕ್ಕೆ ಸ್ವಾಗತ.
+            ಈ ವೆಬ್‌ಸೈಟ್ ಮಕ್ಕಳ ಆರೋಗ್ಯಕರ ಆಹಾರ, ಪೌಷ್ಟಿಕಾಂಶ,
+            ಅಡುಗೆ ವಿಧಾನಗಳು ಮತ್ತು ಸಮತೋಲಿತ ಆಹಾರದ ಬಗ್ಗೆ
+            ಮಾಹಿತಿಯನ್ನು ಒದಗಿಸುತ್ತದೆ.
+        </p>
+
+    </section>
+
+
+    <!-- MAIN FEATURES -->
+
+    <section class="features">
+
+        <h2>Main Features | ಮುಖ್ಯ ವೈಶಿಷ್ಟ್ಯಗಳು</h2>
+
+        <div class="feature-grid">
+
+
+            <!-- FOOD GROUPS -->
+
+            <div class="feature-card">
+
+                <h3>Food Groups</h3>
+
+                <h3 class="kannada">ಆಹಾರ ಗುಂಪುಗಳು</h3>
+
+                <p>
+                    Learn about different food groups and
+                    their importance for children's health.
+                </p>
+
+                <p class="kannada">
+                    ವಿವಿಧ ಆಹಾರ ಗುಂಪುಗಳು ಮತ್ತು ಮಕ್ಕಳ ಆರೋಗ್ಯಕ್ಕೆ
+                    ಅವುಗಳ ಮಹತ್ವದ ಬಗ್ಗೆ ತಿಳಿಯಿರಿ.
+                </p>
+
+                <a href="foodgroups.html">Explore More</a>
+
+            </div>
+
+
+            <!-- NUTRITION -->
+
+            <div class="feature-card">
+
+                <h3>Nutrition</h3>
+
+                <h3 class="kannada">ಪೌಷ್ಟಿಕಾಂಶ</h3>
+
+                <p>
+                    Understand the importance of proteins,
+                    carbohydrates, fats, vitamins and minerals.
+                </p>
+
+                <p class="kannada">
+                    ಪ್ರೋಟೀನ್, ಕಾರ್ಬೋಹೈಡ್ರೇಟ್, ಕೊಬ್ಬು, ಜೀವಸತ್ವಗಳು
+                    ಮತ್ತು ಖನಿಜಗಳ ಮಹತ್ವವನ್ನು ತಿಳಿಯಿರಿ.
+                </p>
+
+                <a href="nutrition.html">Explore More</a>
+
+            </div>
+
+
+            <!-- RECIPES -->
+
+            <div class="feature-card">
+
+                <h3>Healthy Recipes</h3>
+
+                <h3 class="kannada">ಆರೋಗ್ಯಕರ ಅಡುಗೆ ವಿಧಾನಗಳು</h3>
+
+                <p>
+                    Discover simple and nutritious recipes
+                    suitable for children.
+                </p>
+
+                <p class="kannada">
+                    ಮಕ್ಕಳಿಗೆ ಸೂಕ್ತವಾದ ಸರಳ ಮತ್ತು ಪೌಷ್ಟಿಕ
+                    ಅಡುಗೆ ವಿಧಾನಗಳನ್ನು ತಿಳಿಯಿರಿ.
+                </p>
+
+                <a href="recipes.html">Explore More</a>
+
+            </div>
+
+
+            <!-- WEEKLY MENU -->
+
+            <div class="feature-card">
+
+                <h3>Weekly Food Menu</h3>
+
+                <h3 class="kannada">ವಾರದ ಆಹಾರ ಪಟ್ಟಿ</h3>
+
+                <p>
+                    View the weekly food menu and learn
+                    about different meals provided to children.
+                </p>
+
+                <p class="kannada">
+                    ವಾರದ ಆಹಾರ ಪಟ್ಟಿಯನ್ನು ನೋಡಿ ಮತ್ತು ಮಕ್ಕಳಿಗೆ
+                    ನೀಡುವ ವಿವಿಧ ಆಹಾರಗಳ ಬಗ್ಗೆ ತಿಳಿಯಿರಿ.
+                </p>
+
+                <a href="weeklymenu.html">Explore More</a>
+
+            </div>
+
+
+            <!-- QUANTITY CALCULATOR -->
+
+            <div class="feature-card">
+
+                <h3>Quantity Calculator</h3>
+
+                <h3 class="kannada">ಪ್ರಮಾಣ ಲೆಕ್ಕಾಚಾರ</h3>
+
+                <p>
+                    Calculate ingredient quantities according
+                    to the required number of servings.
+                </p>
+
+                <p class="kannada">
+                    ಬೇಕಾದಷ್ಟು ಜನರಿಗೆ ಅನುಗುಣವಾಗಿ ಆಹಾರ ಪದಾರ್ಥಗಳ
+                    ಪ್ರಮಾಣವನ್ನು ಲೆಕ್ಕ ಹಾಕಿ.
+                </p>
+
+                <a href="calculator.html">Explore More</a>
+
+            </div>
+
+
+            <!-- HEALTHY FOOD TIPS -->
+
+            <div class="feature-card">
+
+                <h3>Healthy Food Tips</h3>
+
+                <h3 class="kannada">
+                    ಆರೋಗ್ಯಕರ ಆಹಾರ ಸಲಹೆಗಳು
+                </h3>
+
+                <p>
+                    Learn simple tips to maintain healthy
+                    eating habits and good hygiene.
+                </p>
+
+                <p class="kannada">
+                    ಆರೋಗ್ಯಕರ ಆಹಾರ ಪದ್ಧತಿ ಮತ್ತು ಉತ್ತಮ
+                    ಸ್ವಚ್ಛತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಲು ಸರಳ
+                    ಸಲಹೆಗಳನ್ನು ತಿಳಿಯಿರಿ.
+                </p>
+
+                <a href="healthytips.html">Explore More</a>
+
+            </div>
+
+
+            <!-- CHILD GROWTH AWARENESS -->
+
+            <div class="feature-card">
+
+                <h3>Child Growth Awareness</h3>
+
+                <h3 class="kannada">
+                    ಮಕ್ಕಳ ಬೆಳವಣಿಗೆಯ ಅರಿವು
+                </h3>
+
+                <p>
+                    Learn about child growth monitoring, height,
+                    weight, nutritious food, healthy habits and
+                    the importance of regular health check-ups.
+                </p>
+
+                <p class="kannada">
+                    ಮಕ್ಕಳ ಬೆಳವಣಿಗೆಯ ಮೇಲ್ವಿಚಾರಣೆ, ಎತ್ತರ, ತೂಕ,
+                    ಪೌಷ್ಟಿಕ ಆಹಾರ, ಆರೋಗ್ಯಕರ ಅಭ್ಯಾಸಗಳು ಮತ್ತು
+                    ನಿಯಮಿತ ಆರೋಗ್ಯ ತಪಾಸಣೆಯ ಮಹತ್ವದ ಬಗ್ಗೆ ತಿಳಿಯಿರಿ.
+                </p>
+
+                <a href="childgrowth.html">Explore More</a>
+
+            </div>
+
+
+            <!-- ABOUT US -->
+
+            <div class="feature-card">
+
+                <h3>About Us</h3>
+
+                <h3 class="kannada">ನಮ್ಮ ಬಗ್ಗೆ</h3>
+
+                <p>
+                    Learn more about our project and its
+                    purpose in creating nutrition awareness.
+                </p>
+
+                <p class="kannada">
+                    ನಮ್ಮ ಯೋಜನೆ ಮತ್ತು ಪೌಷ್ಟಿಕಾಂಶ ಅರಿವು ಮೂಡಿಸುವ
+                    ಅದರ ಉದ್ದೇಶದ ಬಗ್ಗೆ ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ.
+                </p>
+
+                <a href="about.html">Explore More</a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            Diet and Nutrition Awareness Tool for Anganwadi Students
+        </p>
+
+        <p class="kannada">
+            ಅಂಗನವಾಡಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಆಹಾರ ಮತ್ತು ಪೌಷ್ಟಿಕಾಂಶ ಅರಿವು ಸಾಧನ
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

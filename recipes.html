@@ -1,0 +1,712 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Healthy Recipes | ಆರೋಗ್ಯಕರ ಅಡುಗೆ ವಿಧಾನಗಳು</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+.recipe-container {
+    display: block !important;
+    width: 100%;
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.recipe-container > h2 {
+    text-align: center;
+    color: #367b39;
+    font-size: 30px;
+}
+
+.recipe-intro {
+    text-align: center;
+    line-height: 1.8;
+    font-size: 17px;
+    margin: 15px auto;
+}
+
+.kannada {
+    display: block;
+    color: #555;
+    margin-top: 6px;
+}
+
+.member-calculator {
+    background: #f0f8ed;
+    padding: 20px;
+    margin: 25px auto;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 650px;
+    border: 1px solid #cbdcc6;
+}
+
+.member-calculator h3 {
+    color: #367b39;
+}
+
+.member-calculator label {
+    display: block;
+    margin: 12px;
+}
+
+.member-calculator input {
+    width: 110px;
+    padding: 10px;
+    margin: 10px;
+    font-size: 18px;
+    border: 1px solid #367b39;
+    border-radius: 7px;
+    text-align: center;
+}
+
+#memberMessage {
+    color: #367b39;
+    font-weight: bold;
+}
+
+.recipe-grid {
+    display: grid !important;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin: 30px auto;
+    box-sizing: border-box;
+}
+
+.recipe-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #ccc;
+    scroll-margin-top: 20px;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.recipe-card h2 {
+    color: #367b39;
+    text-align: center;
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.recipe-card h3 {
+    color: #367b39;
+    margin-top: 20px;
+}
+
+.recipe-card li,
+.recipe-card p {
+    line-height: 1.8;
+}
+
+.nutrition-box {
+    background: #f0f8ed;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 20px;
+    border-left: 5px solid #367b39;
+    overflow-x: auto;
+}
+
+.nutrition-box h3 {
+    color: #367b39;
+    margin-top: 5px;
+}
+
+.nutrition-box table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: white;
+}
+
+.nutrition-box th,
+.nutrition-box td {
+    border: 1px solid #cbdcc6;
+    padding: 9px 5px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.nutrition-box th {
+    background: #dcefd7;
+    color: #285d2b;
+}
+
+.nutrition-note {
+    font-size: 13px;
+    color: #555;
+    margin-top: 10px;
+}
+
+@media (max-width: 650px) {
+    .recipe-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Healthy Recipes | ಆರೋಗ್ಯಕರ ಅಡುಗೆ ವಿಧಾನಗಳು</h1>
+    <p>Nutritious Lunch Recipes for Anganwadi Children</p>
+    <p>ಅಂಗನವಾಡಿ ಮಕ್ಕಳಿಗೆ ಪೌಷ್ಟಿಕ ಮಧ್ಯಾಹ್ನದ ಊಟದ ವಿಧಾನಗಳು</p>
+</header>
+
+<nav>
+    <a href="index.html">Home | ಮುಖಪುಟ</a>
+    <a href="foodgroups.html">Food Groups | ಆಹಾರ ಗುಂಪುಗಳು</a>
+    <a href="nutrition.html">Nutrition | ಪೌಷ್ಟಿಕಾಂಶ</a>
+    <a href="recipes.html">Recipes | ಅಡುಗೆ ವಿಧಾನಗಳು</a>
+    <a href="weeklymenu.html">Weekly Menu | ವಾರದ ಆಹಾರ ಪಟ್ಟಿ</a>
+    <a href="calculator.html">Quantity Calculator | ಪ್ರಮಾಣ ಲೆಕ್ಕಾಚಾರ</a>
+    <a href="about.html">About Us | ನಮ್ಮ ಬಗ್ಗೆ</a>
+</nav>
+
+<div class="recipe-container">
+
+<h2>Healthy Lunch Recipes | ಆರೋಗ್ಯಕರ ಮಧ್ಯಾಹ್ನದ ಊಟದ ವಿಧಾನಗಳು</h2>
+
+<p class="recipe-intro">
+Explore nutritious lunch recipes with ingredients and preparation methods.
+<span class="kannada">
+ಪದಾರ್ಥಗಳು ಮತ್ತು ತಯಾರಿಸುವ ವಿಧಾನಗಳೊಂದಿಗೆ ಪೌಷ್ಟಿಕ ಆಹಾರಗಳನ್ನು ತಿಳಿಯಿರಿ.
+</span>
+</p>
+
+<!-- MEMBER CALCULATOR -->
+
+<div class="member-calculator">
+
+    <h3>Member Calculator | ಸದಸ್ಯರ ಲೆಕ್ಕಾಚಾರ</h3>
+
+    <label for="memberCount">
+        Enter Number of Members | ಸದಸ್ಯರ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ:
+    </label>
+
+    <input type="number" id="memberCount" value="20" min="1" step="1">
+
+    <p id="memberMessage">
+        Ingredient quantities and nutrition values will update automatically.
+    </p>
+
+</div>
+
+<div class="recipe-grid">
+
+<!-- MONDAY -->
+
+<div class="recipe-card" id="sambar">
+
+<h2>Rice & Sambar | ಅನ್ನ ಮತ್ತು ಸಾಂಬಾರ್</h2>
+
+<img src="images/sambar.jpg" alt="Rice and Sambar">
+
+<h3>Ingredients | ಬೇಕಾಗುವ ಪದಾರ್ಥಗಳು</h3>
+
+<ul>
+<li>Rice – 100 g – ಅಕ್ಕಿ</li>
+<li>Toor dal – 40 g – ತೊಗರಿಬೇಳೆ</li>
+<li>Carrot – 30 g – ಕ್ಯಾರೆಟ್</li>
+<li>Beans – 20 g – ಬೀನ್ಸ್</li>
+<li>Tomato – 30 g – ಟೊಮೆಟೊ</li>
+<li>Onion – 20 g – ಈರುಳ್ಳಿ</li>
+<li>Turmeric – ಸ್ವಲ್ಪ ಅರಿಶಿನ</li>
+<li>Oil – 5 ml – ಎಣ್ಣೆ</li>
+<li>Water – ಅಗತ್ಯವಿರುವಷ್ಟು ನೀರು</li>
+</ul>
+
+<h3>Preparation | ತಯಾರಿಸುವ ವಿಧಾನ</h3>
+
+<p>
+Wash and cook the rice separately. Cook toor dal until soft.
+Add chopped vegetables, turmeric and water. Cook well and prepare sambar.
+Serve the sambar with cooked rice.
+</p>
+
+<p class="kannada">
+ಅಕ್ಕಿಯನ್ನು ತೊಳೆದು ಪ್ರತ್ಯೇಕವಾಗಿ ಬೇಯಿಸಿ.
+ತೊಗರಿಬೇಳೆಯನ್ನು ಮೃದುವಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+ಕತ್ತರಿಸಿದ ತರಕಾರಿಗಳು, ಅರಿಶಿನ ಮತ್ತು ನೀರನ್ನು ಸೇರಿಸಿ ಸಾಂಬಾರ್ ತಯಾರಿಸಿ.
+ಬೇಯಿಸಿದ ಅನ್ನದೊಂದಿಗೆ ಸಾಂಬಾರ್ ಬಡಿಸಿ.
+</p>
+
+<div class="nutrition-box">
+<h3>Nutrition Information | ಪೌಷ್ಟಿಕಾಂಶ ಮಾಹಿತಿ</h3>
+
+<p><b>Per Serving | ಒಂದು ಸೇವನೆಗೆ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>144 kcal</td><td>4.6 g</td><td>28.5 g</td><td>1.5 g</td></tr>
+</table>
+
+<p><b>Total Recipe | ಒಟ್ಟು ಅಡುಗೆ ಪ್ರಮಾಣ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>575 kcal</td><td>18.5 g</td><td>114 g</td><td>6 g</td></tr>
+</table>
+
+<p class="nutrition-note">
+Approximate values for 20 members.
+<br>20 ಜನರಿಗೆ ಬೇಕಾಗುವ ಪೌಷ್ಟಿಕಾಂಶದ ಅಂದಾಜು ಪ್ರಮಾಣ.
+</p>
+</div>
+
+</div>
+
+<!-- TUESDAY -->
+
+<div class="recipe-card" id="khichdi">
+
+<h2>Vegetable Khichdi | ತರಕಾರಿ ಖಿಚಡಿ</h2>
+
+<img src="images/khichdi.jpg.jpeg" alt="Vegetable Khichdi">
+
+<h3>Ingredients | ಬೇಕಾಗುವ ಪದಾರ್ಥಗಳು</h3>
+
+<ul>
+<li>Rice – 60 g – ಅಕ್ಕಿ</li>
+<li>Moong dal – 40 g – ಹೆಸರುಬೇಳೆ</li>
+<li>Carrot – 30 g – ಕ್ಯಾರೆಟ್</li>
+<li>Beans – 20 g – ಬೀನ್ಸ್</li>
+<li>Peas – 20 g – ಬಟಾಣಿ</li>
+<li>Turmeric – ಸ್ವಲ್ಪ ಅರಿಶಿನ</li>
+<li>Oil – 5 ml – ಎಣ್ಣೆ</li>
+<li>Water – ಅಗತ್ಯವಿರುವಷ್ಟು ನೀರು</li>
+</ul>
+
+<h3>Preparation | ತಯಾರಿಸುವ ವಿಧಾನ</h3>
+
+<p>
+Wash rice and moong dal. Add chopped vegetables, turmeric and water.
+Cook all ingredients together until soft. Mix well and serve warm.
+</p>
+
+<p class="kannada">
+ಅಕ್ಕಿ ಮತ್ತು ಹೆಸರುಬೇಳೆಯನ್ನು ತೊಳೆಯಿರಿ.
+ಕತ್ತರಿಸಿದ ತರಕಾರಿಗಳು, ಅರಿಶಿನ ಮತ್ತು ನೀರನ್ನು ಸೇರಿಸಿ.
+ಎಲ್ಲಾ ಪದಾರ್ಥಗಳು ಮೃದುವಾಗುವವರೆಗೆ ಬೇಯಿಸಿ ಚೆನ್ನಾಗಿ ಮಿಶ್ರಣ ಮಾಡಿ ಬಡಿಸಿ.
+</p>
+
+<div class="nutrition-box">
+<h3>Nutrition Information | ಪೌಷ್ಟಿಕಾಂಶ ಮಾಹಿತಿ</h3>
+
+<p><b>Per Serving | ಒಂದು ಸೇವನೆಗೆ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>108 kcal</td><td>4 g</td><td>20 g</td><td>1.5 g</td></tr>
+</table>
+
+<p><b>Total Recipe | ಒಟ್ಟು ಅಡುಗೆ ಪ್ರಮಾಣ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>433 kcal</td><td>16 g</td><td>80 g</td><td>6 g</td></tr>
+</table>
+
+<p class="nutrition-note">
+Approximate values for 20 members.
+<br>20 ಜನರಿಗೆ ಬೇಕಾಗುವ ಪೌಷ್ಟಿಕಾಂಶದ ಅಂದಾಜು ಪ್ರಮಾಣ.
+</p>
+</div>
+
+</div>
+
+<!-- WEDNESDAY -->
+
+<div class="recipe-card" id="greengram">
+
+<h2>Rice & Green Gram Dal | ಅನ್ನ ಮತ್ತು ಹೆಸರುಬೇಳೆ</h2>
+
+<img src="images/greenmoongdal.jpg" alt="Rice and Green Gram Dal">
+
+<h3>Ingredients | ಬೇಕಾಗುವ ಪದಾರ್ಥಗಳು</h3>
+
+<ul>
+<li>Rice – 100 g – ಅಕ್ಕಿ</li>
+<li>Green gram – 50 g – ಹೆಸರುಕಾಳು</li>
+<li>Tomato – 30 g – ಟೊಮೆಟೊ</li>
+<li>Onion – 20 g – ಈರುಳ್ಳಿ</li>
+<li>Turmeric – ಸ್ವಲ್ಪ ಅರಿಶಿನ</li>
+<li>Oil – 5 ml – ಎಣ್ಣೆ</li>
+<li>Cumin – ಸ್ವಲ್ಪ ಜೀರಿಗೆ</li>
+<li>Water – ಅಗತ್ಯವಿರುವಷ್ಟು ನೀರು</li>
+</ul>
+
+<h3>Preparation | ತಯಾರಿಸುವ ವಿಧಾನ</h3>
+
+<p>
+Wash and cook the rice separately.
+Cook green gram until soft. Add chopped tomato, onion,
+turmeric and cumin. Cook well and serve with rice.
+</p>
+
+<p class="kannada">
+ಅಕ್ಕಿಯನ್ನು ತೊಳೆದು ಪ್ರತ್ಯೇಕವಾಗಿ ಬೇಯಿಸಿ.
+ಹೆಸರುಕಾಳನ್ನು ಮೃದುವಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+ಟೊಮೆಟೊ, ಈರುಳ್ಳಿ, ಅರಿಶಿನ ಮತ್ತು ಜೀರಿಗೆ ಸೇರಿಸಿ ಚೆನ್ನಾಗಿ ಬೇಯಿಸಿ.
+ಅನ್ನದೊಂದಿಗೆ ಬಡಿಸಿ.
+</p>
+
+<div class="nutrition-box">
+<h3>Nutrition Information | ಪೌಷ್ಟಿಕಾಂಶ ಮಾಹಿತಿ</h3>
+
+<p><b>Per Serving | ಒಂದು ಸೇವನೆಗೆ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>160 kcal</td><td>5.5 g</td><td>31 g</td><td>1.5 g</td></tr>
+</table>
+
+<p><b>Total Recipe | ಒಟ್ಟು ಅಡುಗೆ ಪ್ರಮಾಣ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>640 kcal</td><td>22 g</td><td>124 g</td><td>6 g</td></tr>
+</table>
+
+<p class="nutrition-note">
+Approximate values for 20 members.
+<br>20 ಜನರಿಗೆ ಬೇಕಾಗುವ ಪೌಷ್ಟಿಕಾಂಶದ ಅಂದಾಜು ಪ್ರಮಾಣ.
+</p>
+</div>
+
+</div>
+
+<!-- THURSDAY -->
+
+<div class="recipe-card" id="pulao">
+
+<h2>Vegetable Pulao | ತರಕಾರಿ ಪಲಾವ್</h2>
+
+<img src="images/vegetablepulao.jpg" alt="Vegetable Pulao">
+
+<h3>Ingredients | ಬೇಕಾಗುವ ಪದಾರ್ಥಗಳು</h3>
+
+<ul>
+<li>Rice – 100 g – ಅಕ್ಕಿ</li>
+<li>Carrot – 30 g – ಕ್ಯಾರೆಟ್</li>
+<li>Beans – 20 g – ಬೀನ್ಸ್</li>
+<li>Peas – 20 g – ಬಟಾಣಿ</li>
+<li>Onion – 20 g – ಈರುಳ್ಳಿ</li>
+<li>Tomato – 20 g – ಟೊಮೆಟೊ</li>
+<li>Oil – 5 ml – ಎಣ್ಣೆ</li>
+<li>Mild spices – ಸ್ವಲ್ಪ ಸುವಾಸನೆಯ ಮಸಾಲೆ</li>
+<li>Water – ಅಗತ್ಯವಿರುವಷ್ಟು ನೀರು</li>
+</ul>
+
+<h3>Preparation | ತಯಾರಿಸುವ ವಿಧಾನ</h3>
+
+<p>
+Wash the rice. Heat oil and add chopped vegetables.
+Add mild spices, rice and water. Cook until the rice and vegetables
+become soft.
+</p>
+
+<p class="kannada">
+ಅಕ್ಕಿಯನ್ನು ತೊಳೆಯಿರಿ. ಪಾತ್ರೆಯಲ್ಲಿ ಎಣ್ಣೆ ಬಿಸಿ ಮಾಡಿ ತರಕಾರಿಗಳನ್ನು ಸೇರಿಸಿ.
+ಸ್ವಲ್ಪ ಮಸಾಲೆ, ಅಕ್ಕಿ ಮತ್ತು ನೀರನ್ನು ಸೇರಿಸಿ.
+ಅಕ್ಕಿ ಮತ್ತು ತರಕಾರಿಗಳು ಮೃದುವಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+</p>
+
+<div class="nutrition-box">
+<h3>Nutrition Information | ಪೌಷ್ಟಿಕಾಂಶ ಮಾಹಿತಿ</h3>
+
+<p><b>Per Serving | ಒಂದು ಸೇವನೆಗೆ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>113 kcal</td><td>2.5 g</td><td>22.5 g</td><td>1.5 g</td></tr>
+</table>
+
+<p><b>Total Recipe | ಒಟ್ಟು ಅಡುಗೆ ಪ್ರಮಾಣ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>452 kcal</td><td>10 g</td><td>90 g</td><td>6 g</td></tr>
+</table>
+
+<p class="nutrition-note">
+Approximate values for 20 members.
+<br>20 ಜನರಿಗೆ ಬೇಕಾಗುವ ಪೌಷ್ಟಿಕಾಂಶದ ಅಂದಾಜು ಪ್ರಮಾಣ.
+</p>
+</div>
+
+</div>
+
+<!-- FRIDAY -->
+
+<div class="recipe-card" id="soppudal">
+
+<h2>Rice & Soppu Dal | ಅನ್ನ ಮತ್ತು ಸೊಪ್ಪಿನ ಬೇಳೆ</h2>
+
+<img src="images/soppudal.jpg" alt="Rice and Soppu Dal">
+
+<h3>Ingredients | ಬೇಕಾಗುವ ಪದಾರ್ಥಗಳು</h3>
+
+<ul>
+<li>Rice – 100 g – ಅಕ್ಕಿ</li>
+<li>Toor dal – 40 g – ತೊಗರಿಬೇಳೆ</li>
+<li>Spinach – 40 g – ಪಾಲಕ್ ಸೊಪ್ಪು</li>
+<li>Tomato – 30 g – ಟೊಮೆಟೊ</li>
+<li>Onion – 20 g – ಈರುಳ್ಳಿ</li>
+<li>Turmeric – ಸ್ವಲ್ಪ ಅರಿಶಿನ</li>
+<li>Oil – 5 ml – ಎಣ್ಣೆ</li>
+<li>Water – ಅಗತ್ಯವಿರುವಷ್ಟು ನೀರು</li>
+</ul>
+
+<h3>Preparation | ತಯಾರಿಸುವ ವಿಧಾನ</h3>
+
+<p>
+Wash and cook the rice separately.
+Cook toor dal until soft. Add washed and chopped spinach,
+tomato, onion and turmeric. Cook well and serve with rice.
+</p>
+
+<p class="kannada">
+ಅಕ್ಕಿಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಬೇಯಿಸಿ.
+ತೊಗರಿಬೇಳೆಯನ್ನು ಮೃದುವಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+ತೊಳೆದ ಮತ್ತು ಕತ್ತರಿಸಿದ ಪಾಲಕ್ ಸೊಪ್ಪು, ಟೊಮೆಟೊ,
+ಈರುಳ್ಳಿ ಮತ್ತು ಅರಿಶಿನ ಸೇರಿಸಿ ಚೆನ್ನಾಗಿ ಬೇಯಿಸಿ.
+ಅನ್ನದೊಂದಿಗೆ ಬಡಿಸಿ.
+</p>
+
+<div class="nutrition-box">
+<h3>Nutrition Information | ಪೌಷ್ಟಿಕಾಂಶ ಮಾಹಿತಿ</h3>
+
+<p><b>Per Serving | ಒಂದು ಸೇವನೆಗೆ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>144 kcal</td><td>4.8 g</td><td>28 g</td><td>1.5 g</td></tr>
+</table>
+
+<p><b>Total Recipe | ಒಟ್ಟು ಅಡುಗೆ ಪ್ರಮಾಣ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>575 kcal</td><td>19 g</td><td>112 g</td><td>6 g</td></tr>
+</table>
+
+<p class="nutrition-note">
+Approximate values for 20 members.
+<br>20 ಜನರಿಗೆ ಬೇಕಾಗುವ ಪೌಷ್ಟಿಕಾಂಶದ ಅಂದಾಜು ಪ್ರಮಾಣ.
+</p>
+</div>
+
+</div>
+
+<!-- SATURDAY -->
+
+<div class="recipe-card" id="upma">
+
+<h2>Vegetable Upma | ತರಕಾರಿ ಉಪ್ಪಿಟ್ಟು</h2>
+
+<img src="images/upma.jpg.jpeg" alt="Vegetable Upma">
+
+<h3>Ingredients | ಬೇಕಾಗುವ ಪದಾರ್ಥಗಳು</h3>
+
+<ul>
+<li>Rava – 100 g – ರವೆ</li>
+<li>Carrot – 30 g – ಕ್ಯಾರೆಟ್</li>
+<li>Beans – 20 g – ಬೀನ್ಸ್</li>
+<li>Peas – 20 g – ಬಟಾಣಿ</li>
+<li>Onion – 20 g – ಈರುಳ್ಳಿ</li>
+<li>Mustard seeds – ಸ್ವಲ್ಪ ಸಾಸಿವೆ</li>
+<li>Curry leaves – ಸ್ವಲ್ಪ ಕರಿಬೇವು</li>
+<li>Oil – 5 ml – ಎಣ್ಣೆ</li>
+<li>Water – ಅಗತ್ಯವಿರುವಷ್ಟು ನೀರು</li>
+</ul>
+
+<h3>Preparation | ತಯಾರಿಸುವ ವಿಧಾನ</h3>
+
+<p>
+Dry roast the rava in a pan. Heat oil and add mustard seeds,
+curry leaves and chopped onion. Add vegetables and cook well.
+Add water and slowly add the roasted rava while stirring.
+Cook until soft and serve warm.
+</p>
+
+<p class="kannada">
+ಪಾತ್ರೆಯಲ್ಲಿ ರವೆಯನ್ನು ಹುರಿದುಕೊಳ್ಳಿ.
+ಎಣ್ಣೆ ಬಿಸಿ ಮಾಡಿ ಸಾಸಿವೆ, ಕರಿಬೇವು ಮತ್ತು ಕತ್ತರಿಸಿದ ಈರುಳ್ಳಿ ಸೇರಿಸಿ.
+ತರಕಾರಿಗಳನ್ನು ಸೇರಿಸಿ ಬೇಯಿಸಿ.
+ನೀರು ಸೇರಿಸಿ ಹುರಿದ ರವೆಯನ್ನು ನಿಧಾನವಾಗಿ ಹಾಕಿ ಮಿಶ್ರಣ ಮಾಡಿ.
+ಮೃದುವಾಗುವವರೆಗೆ ಬೇಯಿಸಿ ಬಡಿಸಿ.
+</p>
+
+<div class="nutrition-box">
+<h3>Nutrition Information | ಪೌಷ್ಟಿಕಾಂಶ ಮಾಹಿತಿ</h3>
+
+<p><b>Per Serving | ಒಂದು ಸೇವನೆಗೆ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>115 kcal</td><td>3 g</td><td>21 g</td><td>2 g</td></tr>
+</table>
+
+<p><b>Total Recipe | ಒಟ್ಟು ಅಡುಗೆ ಪ್ರಮಾಣ</b></p>
+
+<table>
+<tr><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+<tr><td>460 kcal</td><td>12 g</td><td>84 g</td><td>8 g</td></tr>
+</table>
+
+<p class="nutrition-note">
+Approximate values for 20 members.
+<br>20 ಜನರಿಗೆ ಬೇಕಾಗುವ ಪೌಷ್ಟಿಕಾಂಶದ ಅಂದಾಜು ಪ್ರಮಾಣ.
+</p>
+</div>
+
+</div>
+
+</div>
+</div>
+
+<footer>
+    <p>Diet and Nutrition Awareness Tool for Anganwadi</p>
+    <p>ಅಂಗನವಾಡಿಗಾಗಿ ಆಹಾರ ಮತ್ತು ಪೌಷ್ಟಿಕಾಂಶ ಅರಿವು ಸಾಧನ</p>
+    <p>ಆರೋಗ್ಯಕರ ಆಹಾರ – ಆರೋಗ್ಯಕರ ಜೀವನ</p>
+</footer>
+
+<script>
+
+const baseMembers = 4;
+
+const memberInput = document.getElementById("memberCount");
+const memberMessage = document.getElementById("memberMessage");
+
+// Store original ingredient quantities and nutrition values
+document.querySelectorAll(".recipe-card").forEach(card => {
+
+    card.querySelectorAll("li").forEach(item => {
+        item.dataset.original = item.textContent;
+    });
+
+    const tables = card.querySelectorAll(".nutrition-box table");
+
+    if (tables.length >= 2) {
+
+        const cells = tables[1].querySelectorAll("tr:last-child td");
+
+        cells.forEach(cell => {
+            cell.dataset.original = cell.textContent;
+        });
+
+    }
+
+});
+
+// Format numbers
+function formatNumber(number) {
+    return Number(number.toFixed(2)).toString();
+}
+
+// Calculate quantities for selected members
+function calculateMembers() {
+
+    const members = Number(memberInput.value);
+
+    if (!Number.isInteger(members) || members < 1) {
+        memberMessage.textContent =
+            "Please enter a whole number greater than zero.";
+        return;
+    }
+
+    const multiplier = members / baseMembers;
+
+    document.querySelectorAll(".recipe-card").forEach(card => {
+
+        // Update ingredient quantities
+        card.querySelectorAll("li").forEach(item => {
+
+            const original = item.dataset.original;
+
+            item.textContent = original.replace(
+                /(\d+(?:\.\d+)?)\s*(g|ml)/i,
+                function(match, quantity, unit) {
+
+                    const newQuantity = Number(quantity) * multiplier;
+
+                    return formatNumber(newQuantity) + " " + unit;
+
+                }
+            );
+
+        });
+
+        // Update total recipe nutrition
+        const tables = card.querySelectorAll(".nutrition-box table");
+
+        if (tables.length >= 2) {
+
+            const cells = tables[1].querySelectorAll("tr:last-child td");
+
+            cells.forEach(cell => {
+
+                const original = cell.dataset.original;
+
+                cell.textContent = original.replace(
+                    /(\d+(?:\.\d+)?)/,
+                    function(number) {
+                        return formatNumber(Number(number) * multiplier);
+                    }
+                );
+
+            });
+
+        }
+
+        // Update Kannada and English note
+        const note = card.querySelector(".nutrition-note");
+
+        if (note) {
+
+            note.innerHTML =
+                "Approximate values for " + members + " members." +
+                "<br>" + members +
+                " ಜನರಿಗೆ ಬೇಕಾಗುವ ಪೌಷ್ಟಿಕಾಂಶದ ಅಂದಾಜು ಪ್ರಮಾಣ.";
+
+        }
+
+    });
+
+    memberMessage.textContent =
+        "Updated ingredient quantities and nutrition for " +
+        members + " members.";
+
+}
+
+// Calculate when page opens
+calculateMembers();
+
+// Calculate whenever member number changes
+memberInput.addEventListener("input", calculateMembers);
+
+</script>
+
+</body>
+</html>
